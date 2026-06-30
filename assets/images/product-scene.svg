@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <defs>
+    <linearGradient id="sceneBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fff8"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4CAF50" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#4CAF50" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#4CAF50" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="30" fill="url(#sceneBg)"/>
+  <!-- Desk/table surface -->
+  <rect x="0" y="300" width="600" height="100" fill="#f5f5f5" rx="0"/>
+  <line x1="0" y1="300" x2="600" y2="300" stroke="#e8e8e8" stroke-width="1"/>
+  <!-- Clean air wave -->
+  <ellipse cx="300" cy="220" rx="180" ry="60" fill="url(#wave)"/>
+  <ellipse cx="300" cy="220" rx="130" ry="40" fill="url(#wave)"/>
+  <ellipse cx="300" cy="220" rx="80" ry="22" fill="#4CAF50" opacity="0.06"/>
+  <!-- Product on desk -->
+  <rect x="250" y="130" width="100" height="180" rx="24" fill="white" stroke="#e8e8e8" stroke-width="1.5"/>
+  <rect x="260" y="145" width="80" height="6" rx="3" fill="#4CAF50" opacity="0.15"/>
+  <rect x="260" y="158" width="80" height="6" rx="3" fill="#4CAF50" opacity="0.15"/>
+  <rect x="260" y="171" width="80" height="6" rx="3" fill="#4CAF50" opacity="0.15"/>
+  <rect x="275" y="210" width="50" height="35" rx="8" fill="#f5f5f5"/>
+  <circle cx="300" cy="227" r="8" fill="#4CAF50" opacity="0.7"/>
+  <text x="300" y="231" text-anchor="middle" font-family="system-ui" font-size="7" fill="white" font-weight="600">ON</text>
+  <circle cx="300" cy="260" r="5" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="300" cy="260" r="2" fill="#4CAF50"/>
+  <!-- Stand -->
+  <rect x="285" y="310" width="30" height="12" rx="3" fill="#d0d0d0"/>
+  <!-- Laptop (office context) -->
+  <rect x="380" y="200" width="120" height="8" rx="2" fill="#c0c0c0"/>
+  <rect x="385" y="135" width="110" height="72" rx="6" fill="#e0e0e0"/>
+  <rect x="390" y="140" width="100" height="62" rx="4" fill="#f0f0f0"/>
+  <rect x="395" y="145" width="40" height="3" rx="1.5" fill="#d0d0d0"/>
+  <rect x="395" y="155" width="60" height="3" rx="1.5" fill="#d0d0d0"/>
+  <rect x="395" y="165" width="50" height="3" rx="1.5" fill="#d0d0d0"/>
+  <!-- Plant -->
+  <rect x="90" y="250" width="30" height="50" rx="4" fill="#d0d0d0"/>
+  <circle cx="105" cy="245" r="20" fill="#4CAF50" opacity="0.3"/>
+  <circle cx="95" cy="235" r="15" fill="#4CAF50" opacity="0.25"/>
+  <circle cx="115" cy="238" r="12" fill="#4CAF50" opacity="0.2"/>
+  <!-- Coffee cup -->
+  <rect x="440" y="260" width="25" height="30" rx="3" fill="#f0f0f0" stroke="#e0e0e0" stroke-width="1"/>
+  <path d="M465 270 Q475 270 475 280 Q475 290 465 290" stroke="#e0e0e0" stroke-width="1.5" fill="none"/>
+  <!-- Air flow particles from product -->
+  <circle cx="240" cy="200" r="2" fill="#4CAF50" opacity="0.3"/>
+  <circle cx="360" cy="180" r="2.5" fill="#4CAF50" opacity="0.2"/>
+  <circle cx="220" cy="230" r="1.5" fill="#4CAF50" opacity="0.25"/>
+  <circle cx="380" cy="210" r="1.8" fill="#4CAF50" opacity="0.2"/>
+  <circle cx="200" cy="250" r="2" fill="#4CAF50" opacity="0.15"/>
+  <circle cx="400" cy="240" r="1.5" fill="#4CAF50" opacity="0.15"/>
+</svg>

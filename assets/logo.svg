@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none">
+  <path d="M12 24C12 14.059 20.059 6 30 6C39.941 6 48 14.059 48 24C48 33.941 39.941 42 30 42C20.059 42 12 33.941 12 24Z" fill="#4CAF50" opacity="0.15"/>
+  <path d="M18 24C18 17.373 23.373 12 30 12C36.627 12 42 17.373 42 24C42 30.627 36.627 36 30 36C23.373 36 18 30.627 18 24Z" fill="#4CAF50" opacity="0.25"/>
+  <path d="M24 24C24 20.686 26.686 18 30 18C33.314 18 36 20.686 36 24C36 27.314 33.314 30 30 30C26.686 30 24 27.314 24 24Z" fill="#4CAF50"/>
+  <path d="M30 8V6" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  <path d="M30 42V40" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  <path d="M14 24H12" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  <path d="M48 24H46" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  <path d="M17.5 12.5L16 11" stroke="#4CAF50" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M44 37L42.5 35.5" stroke="#4CAF50" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M44 11L42.5 12.5" stroke="#4CAF50" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M17.5 35.5L16 37" stroke="#4CAF50" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M30 16V20" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M30 28V32" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M22 24H26" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M34 24H38" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <text x="58" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#1a1a1a" letter-spacing="1">AirPure</text>
+  <text x="58" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#757575" letter-spacing="3">GO</text>
+</svg>
