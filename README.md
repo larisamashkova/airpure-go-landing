@@ -98,3 +98,22 @@ start index3.html  # Offer 3
 5. Добавить блок отзывов
 6. Локализация на английский для международного рынка
 7. PWA для офлайн-доступа
+
+## 🌐 Демо
+
+https://larisamashkova.github.io/airpure-go-landing/
+
+## Что реализовано
+
+- Современный минималистичный дизайн
+- Адаптивная верстка (Desktop / Tablet / Mobile)
+- Vanilla HTML, CSS, JavaScript
+- SEO-оптимизация
+- Легкие анимации
+- UX-ориентированная структура лендинга
+
+## Варианты
+
+- Главная версия: https://larisamashkova.github.io/airpure-go-landing/
+- Вариант 2: https://larisamashkova.github.io/airpure-go-landing/index2.html
+- Вариант 3: https://larisamashkova.github.io/airpure-go-landing/index3.html
